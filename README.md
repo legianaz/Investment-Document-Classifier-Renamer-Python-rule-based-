@@ -1,0 +1,2 @@
+# Investment-Document-Classifier-Renamer-Python-rule-based-
+Automates a manual back-office task from investment operations: taking a pile of downloaded fund documents, identifying what each one is, finding its date, and renaming it to a consistent convention before upload. It replaces the legacy manual process of opening each PDF, reading it, and hand-renaming it by date, document type, fund and legalentity
